@@ -1,3 +1,4 @@
+import "./globals.css";
 export const metadata = { title: "Guzang Cooperative", description: "Save. Borrow. Grow Together." }
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
